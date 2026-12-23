@@ -1,0 +1,13 @@
+{
+  "runtimes": {
+    "node": "22"
+  },
+  "setup": [
+    "cd ui && npm ci"
+  ],
+  "checks": {
+    "lint": "cd ui && npm run format:check",
+    "typecheck": "cd ui && npm run typecheck",
+    "build": "cd ui && npm run build"
+  }
+}
